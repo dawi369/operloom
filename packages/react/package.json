@@ -23,11 +23,11 @@
   },
   "dependencies": {
     "@operloom/client": "workspace:*",
-    "@tanstack/react-query": "^5.103.2"
+    "@tanstack/react-query": "^5.108.9"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
-    "react": "^19.3.0"
+    "@types/react": "^19.3.4",
+    "react": "^19.3.1"
   },
   "peerDependencies": {
     "react": ">=19"
